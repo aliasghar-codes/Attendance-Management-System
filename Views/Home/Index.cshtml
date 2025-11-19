@@ -1,0 +1,70 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Attendance Management System</title>
+    <link rel="stylesheet" href="~/css/Home/style.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="./images/logo.png" alt="Attendance System Logo" />
+            <div class="nav-buttons">
+                @{
+                    bool LoggedIn = ViewData["IsLoggedIn"] as bool? ?? false;
+                }
+
+                @if (LoggedIn)
+                {
+                    <button id="logoutButton">Logout</button>
+                    <button onclick="location.href='/teacher'">Dashboard</button>
+                }
+                else
+                {
+                    <button onclick="location.href='/login'">Login</button>
+                    <button onclick="location.href='/signup'">Signup</button>
+                }
+                
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Welcome to Attendance Management System</h1>
+        <span>
+            Manage student attendance efficiently with this web app.
+        </span>
+        <p>
+            Registered Teachers can:
+        </p>
+        <ul class="features">
+            <li>Mark attendance for students</li>
+            <li>Generate Attendance Reports</li>
+            <li>Add new students to the database</li>
+            <li>See Available students</li>
+            <li>Update student details anytime</li>
+            <li>Delete students when necessary</li>
+        </ul>
+    </main>
+
+    <footer>
+        &copy; 2025 Attendance Management System. All rights reserved.
+    </footer>
+</body>
+<script>
+    function deleteCookie(name) {
+        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+    }
+
+    document.getElementById('logoutButton')?.addEventListener('click', function() {
+        deleteCookie('UserSession');
+        window.location.href = '/login';
+    });
+</script>
+</html>
+

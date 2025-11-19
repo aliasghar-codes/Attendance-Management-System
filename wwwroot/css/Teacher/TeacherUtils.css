@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3rem;
+  height: 17vh;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+header > a img {
+  width: 6rem;
+}
+
+header > div {
+  display: flex;
+  align-items: center;
+}
+
+header div img {
+  height: 3.5rem;
+  margin-right: 0.6rem;
+}
+
+header h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+header p {
+  color: rgba(0, 0, 0, 0.5);
+  font-size: 0.9rem;
+}
+
+main nav {
+  padding-top: 3rem;
+  width: 15%;
+}
+
+main {
+  display: flex;
+  min-height: 83vh;
+}
+
+main nav a {
+  display: flex;
+  gap: 0.5rem;
+}
+
+main nav svg {
+  width: 1rem;
+}
+
+main nav ul a {
+  width: 100%;
+  padding-left: 3rem;
+  transition: .3s ease;
+  padding: 1.5rem 2rem;
+}
+
+main nav ul li {
+  margin: .5rem 0;
+  transition: .3s ease;
+}
+
+main nav ul li:hover {
+  background-color: #005F73;
+}
+main nav ul li:hover a{
+  color: white;
+}
+section {
+  border-left: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 4rem 3rem;
+  width: 100%;
+}

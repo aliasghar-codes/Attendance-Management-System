@@ -1,0 +1,178 @@
+﻿main nav li:nth-child(3) {
+    background-color: #005F73;
+}
+
+    main nav li:nth-child(3) a {
+        color: white;
+        font-weight: bold;
+    }
+
+.student-form {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.form-group {
+    margin-bottom: 1.3rem;
+    max-width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-group-date {
+    margin-bottom: 1.3rem;
+    max-width: 50%;
+}
+
+input.form-control {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease-in-out;
+}
+
+    input.form-control:focus {
+        border-color: #001219;
+    }
+
+.text-danger {
+    color: #d9534f;
+    font-size: 13px;
+}
+
+.text-success {
+    color: #659b89;
+    font-size: 13px;
+}
+
+button.btn-primary {
+    display: block;
+    margin: 2.3rem auto 0 auto;
+    padding: 10px 24px;
+    background-color: #005F73;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+button.btn-primary:hover {
+        background-color: #00414e;
+    }
+
+.section-top a {
+    padding: 10px 24px;
+    background-color: #005F73;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    height: 20%;
+}
+
+    .section-top a:hover {
+        background-color: #00414e;
+    }
+
+    .update-form-bottom .form-group {
+        display: flex;
+        align-items: center;
+    }
+
+    .update-form-bottom .form-group label {
+        width: 8rem;
+    }
+
+section h2 {
+    font-weight: 400;
+    font-size: 2rem;
+    margin-bottom: 4rem;
+}
+
+.styled-table-report {
+    border-collapse: collapse;
+    margin: 0 auto;
+    font-size: 16px;
+    width: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+    .styled-table-report thead tr {
+        background-color: #0A9396;
+        color: #ffffff;
+        text-align: left;
+    }
+
+    .styled-table-report th,
+    .styled-table-report td {
+        padding: 12px 20px;
+    }
+
+    .styled-table-report tbody tr {
+        border-bottom: 1px solid #dddddd;
+    }
+
+        .styled-table-report tbody tr:nth-of-type(even) {
+            background-color: #f3f3f3;
+        }
+
+        .styled-table-report tbody tr:last-of-type {
+            border-bottom: 2px solid #009879;
+        }
+
+        .styled-table-report tbody tr:hover {
+            background-color: #94D2BD;
+        }
+
+.styled-table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    font-size: 16px;
+    width: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.styled-table thead tr {
+    background-color: #0A9396;
+    color: #ffffff;
+    text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+    padding: 12px 20px;
+}
+
+.styled-table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+    .styled-table tbody tr:nth-of-type(even) {
+        background-color: #f3f3f3;
+    }
+
+    .styled-table tbody tr:last-of-type {
+        border-bottom: 2px solid #009879;
+    }
+
+    .styled-table tbody tr:hover {
+        background-color: #94D2BD;
+    }
+
+.date-control{
+    width: 25%;
+    margin-top: 5rem;
+}
